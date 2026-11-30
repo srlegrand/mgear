@@ -13,7 +13,7 @@ from functools import partial
 import math
 
 
-RE_ATTR_INDEX = re.compile("\[([0-9]+)\]")
+RE_ATTR_INDEX = re.compile(r"\[([0-9]+)\]")
 
 
 def _getPivots(node, **kwargs):

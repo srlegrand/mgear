@@ -385,7 +385,7 @@ def BindGeometry(name, silent=False):
     if "." not in name:
         return None
 
-    if not re.search("\[[0-9:]+\]$", name):
+    if not re.search(r"\[[0-9:]+\]$", name):
         name += "[:]"
 
     _SELECTION_LIST.clear()

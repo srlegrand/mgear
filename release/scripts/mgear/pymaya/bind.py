@@ -11,7 +11,7 @@ def __find_attr(name):
     nspts = re.split("[.]", name)
     cur = node.BindNode(nspts[0])
     for n in nspts[1:]:
-        res = re.search("([^[]+)\[?([0-9]+)?\]?", n)
+        res = re.search(r"([^[]+)\[?([0-9]+)?\]?", n)
         if not res:
             raise Exception("Unexpected name")
 

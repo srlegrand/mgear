@@ -151,7 +151,7 @@ def generate_gpu_cache(geo_node, cache_name, start, end, rig_node, lock=False):
     cache_destination = get_cache_destination_path()
 
     try:
-        file_name = re.sub('[^\w_.)( -]', '_', cache_name)
+        file_name = re.sub(r'[^\w_.)( -]', '_', cache_name)
         file_name += "_{}".format(get_time_stamp())
         # Runs the GPU cache generation
         gpu_file = cmds.gpuCache("{}".format(geo_node),

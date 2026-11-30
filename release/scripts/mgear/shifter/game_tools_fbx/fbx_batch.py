@@ -100,7 +100,7 @@ def perform_fbx_condition(
             for geo_index in reversed(range(len(root_geos))):
                 geo_root = root_geos[geo_index]
                 geo_long_names = cmds.ls(geo_root, long=True)
-                if len(geo_long_names) is not 1:
+                if len(geo_long_names) != 1:
                     print("Too many {} found".format(geo_root))
                     return False
                 geo_long_name = geo_long_names[0]

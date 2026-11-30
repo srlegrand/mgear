@@ -32,8 +32,8 @@ from mgear.core.pickWalk import get_all_tag_children
 # =============================================================================
 # constants
 # =============================================================================
-EXPR_LEFT_SIDE = re.compile("L(\d+)")
-EXPR_RIGHT_SIDE = re.compile("R(\d+)")
+EXPR_LEFT_SIDE = re.compile(r"L(\d+)")
+EXPR_RIGHT_SIDE = re.compile(r"R(\d+)")
 
 CTRL_GRP_SUFFIX = "_controllers_grp"
 PLOT_GRP_SUFFIX = "_PLOT_grp"

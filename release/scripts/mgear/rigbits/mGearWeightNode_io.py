@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 import mGearWeightNode_io
 
 # Find all the weight Nodes
