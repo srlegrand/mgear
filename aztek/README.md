@@ -29,7 +29,9 @@ in the same modules folder.
 
 ## Releases
 
-The Aztek release workflow (Actions > Aztek release > Run workflow) builds Linux, Windows and macOS against the Aztek
-commit given and publishes `v<mGear version>-aztek-abi<N>` with one zip a platform:
-`mgear-5.4.8-aztek-abi3-linux-x64.zip`, `...-windows-x64.zip`, `...-macos.zip`. A plug-in works with every Aztek of the
+The Aztek release workflow (Actions > Aztek release > Run workflow) builds Linux (x64 and arm64, in Rocky 8 so the
+plug-ins load on every Linux Aztek supports), Windows and macOS (universal) against the Aztek release tag or commit
+given and publishes `v<mGear version>-aztek-abi<N>` with one zip a platform: `mgear-5.4.8-aztek-abi4-linux-x64.zip`,
+`...-linux-arm64.zip`, `...-windows-x64.zip`, `...-macos.zip`. A release already published is never replaced: older
+Aztek versions find their build there. A plug-in works with every Aztek of the
 same plug-in ABI (`AZTEK_ABI_VERSION` in Aztek's `devkit/include/aztek/abi.h`).

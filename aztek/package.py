@@ -39,7 +39,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--plugins", required=True, help="the build's plug-ins folder")
     p.add_argument("--devkit", required=True, help="Aztek's devkit folder the plug-ins were built with")
-    p.add_argument("--platform", required=True, help="linux-x64, windows-x64 or macos")
+    p.add_argument("--platform", required=True, help="linux-x64, linux-arm64, windows-x64 or macos")
     p.add_argument("--out", default="dist")
     a = p.parse_args()
 
