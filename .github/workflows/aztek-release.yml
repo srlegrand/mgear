@@ -65,7 +65,8 @@ jobs:
       - name: Build
         run: cmake --build build-aztek --config Release
       - name: Package
-        run: python aztek/package.py --plugins build-aztek/plug-ins --devkit aztek-src/devkit --platform ${{ matrix.platform }} --out dist
+        shell: bash
+        run: $(command -v python3 || command -v python) aztek/package.py --plugins build-aztek/plug-ins --devkit aztek-src/devkit --platform ${{ matrix.platform }} --out dist
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.platform }}
